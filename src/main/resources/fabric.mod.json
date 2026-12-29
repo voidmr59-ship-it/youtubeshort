@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "mcshorts",
+  "version": "1.0.0",
+  "name": "MC Shorts",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.shorts.ShortsMod"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*", "mcef": "*" }
+}
